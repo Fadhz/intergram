@@ -138,8 +138,7 @@ export function createChatServer({ token, chatId, webhookSecret, publicUrl, tele
   return { app, http, io, initialize, close };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  try {
+export async function startChatServer() {
     const server = createChatServer({
       token: process.env.TELEGRAM_TOKEN,
       chatId: process.env.TELEGRAM_CHAT_ID,
@@ -150,6 +149,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     await server.initialize();
     server.http.listen(Number(process.env.PORT) || 3000, '0.0.0.0', () => console.log('Private Intergram is ready'));
     process.on('SIGTERM', async () => { await server.close(); process.exit(0); });
+    return server;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  try {
+    await startChatServer();
   } catch (error) {
     console.error(error.message);
     process.exit(1);

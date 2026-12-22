@@ -1,6 +1,6 @@
 # Intergram dengan bot pribadi Fadhz
 
-Server Node.js 24 terpisah dari kode Intergram lama. Express 5 dan Socket.IO 4 melayani halaman dan chat tanpa build frontend. Token hanya digunakan server untuk API resmi Telegram. Tidak menggunakan server atau bot publik Intergram.
+Server Node.js 20.20+ terpisah dari kode Intergram lama. Express 5 dan Socket.IO 4 melayani halaman dan chat tanpa build frontend. Token hanya digunakan server untuk API resmi Telegram. Tidak menggunakan server atau bot publik Intergram.
 
 ## Render
 
@@ -20,3 +20,7 @@ Untuk mencoba lokal: `npm ci`, salin `.env.example` menjadi `.env`, isi secret s
 `/healthz` hanya mengembalikan Ready setelah verifikasi bot dan pendaftaran webhook berhasil. Log tidak mencetak token, isi pesan, atau URL API yang memuat token. Webhook memerlukan secret Telegram dan hanya menerima balasan dari akun penerima. Sesi pengunjung acak dibuat menggunakan Web Crypto dan disimpan di sessionStorage. Pesan biasa admin tidak disiarkan.
 
 Lisensi MPL-2.0 sesuai LICENSE di root repositori. Proyek asal: https://github.com/idoco/intergram.
+
+## cPanel
+
+Gunakan startup `passenger.cjs`. Lihat [CPANEL.md](CPANEL.md) untuk pengaturan hosting. Paket telah diuji dengan Node.js 20.20.0 menggunakan Telegram mock; pengiriman asli harus diuji setelah instalasi.
