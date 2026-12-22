@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chat dengan Fadhz</title>
-<meta name="description" content="Hubungi Fadhz melalui live chat yang terhubung ke Telegram.">
+<meta name="description" content="Hubungi Fadhz melalui live chat dengan bot Telegram pribadi.">
+<meta http-equiv="refresh" content="0; url=https://chatbot.smafta.sch.id/">
+<link rel="canonical" href="https://chatbot.smafta.sch.id/">
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;font:17px/1.6 system-ui,sans-serif;color:#17334a;background:#f1f6fa;display:grid;place-items:center;padding:24px}main{max-width:600px;padding:40px;background:white;border:1px solid #dce7ee;border-radius:24px;box-shadow:0 16px 60px #17334a0a}small{color:#2475a1;font-weight:700}h1{font-size:clamp(30px,6vw,44px);line-height:1.15;margin:16px 0}p{color:#506575}footer{margin-top:32px;font-size:13px;color:#607585}a{color:#176899}#load-error{color:#9e2929}
 </style>
@@ -12,26 +14,10 @@
 <body>
 <main>
 <small>FADHZ · LIVE CHAT</small>
-<h1>Ada yang ingin ditanyakan?</h1>
-<p>Tekan tombol chat di kanan bawah untuk mengirim pesan. Saya akan membalas melalui Telegram dan balasannya akan muncul di sini.</p>
-<p>Biarkan halaman tetap terbuka sambil menunggu balasan.</p>
-<p id="load-error" hidden>Widget belum berhasil dimuat. Periksa koneksi internet, lalu muat ulang halaman.</p>
-<footer>Chat diteruskan melalui layanan Intergram dan Telegram. Hindari mengirim kata sandi atau informasi rahasia.<br><a href="https://github.com/Fadhz/intergram">Kode sumber</a> · <a href="https://github.com/idoco/intergram">Tentang Intergram</a></footer>
+<h1>Chat dengan Fadhz</h1>
+<p>Membuka halaman chat pribadi…</p>
+<p><a href="https://chatbot.smafta.sch.id/">Buka chat dengan Fadhz</a></p>
+<footer>Pesan terhubung ke bot Telegram pribadi Fadhz.<br><a href="https://github.com/Fadhz/intergram">Kode sumber</a></footer>
 </main>
-<script>
-window.intergramId = "130836744";
-window.intergramCustomizations = {
-titleClosed: "Chat dengan Fadhz",
-titleOpen: "Chat dengan Fadhz",
-introMessage: "Halo! Silakan tulis pesan Anda di sini.",
-autoResponse: "Pesan Anda telah dikirim. Silakan tunggu balasan.",
-autoNoResponse: "Saya belum sempat membalas. Biarkan halaman ini tetap terbuka, ya.",
-mainColor: "#176899",
-alwaysUseFloatingButton: true,
-visitorPronoun: "Anda",
-disableLoadmill: true
-};
-</script>
-<script id="intergram" src="./vendor/widget.js" onerror="document.getElementById('load-error').hidden=false"></script>
 </body>
 </html>
