@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: fadhz-intergram-private
+    runtime: node
+    plan: free
+    region: singapore
+    branch: master
+    rootDir: selfhost
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: TELEGRAM_CHAT_ID
+        value: "130836744"
+      - key: TELEGRAM_TOKEN
+        sync: false
+      - key: TELEGRAM_WEBHOOK_SECRET
+        generateValue: true
