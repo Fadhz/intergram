@@ -1,0 +1,1 @@
+Widget Intergram, disalin tanpa perubahan dari https://www.intergram.xyz/js/widget.js pada 22 Desember 2026. Sumber: https://github.com/idoco/intergram. Lisensi MPL-2.0 ada di LICENSE. Halaman mematikan integrasi Loadmill dengan disableLoadmill: true. Backend chat tetap memakai layanan publik Intergram.
